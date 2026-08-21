@@ -1,0 +1,23 @@
+--- a/ext/POSIX/POSIX.xs
++++ b/ext/POSIX/POSIX.xs
+@@ -458,6 +458,20 @@
+ #ifdef isnormal
+ #  define c99_isnormal	isnormal
+ #endif
++/* SCO OpenServer 5 defines these in <math.h> using its own IEEE-754
++ * unordered-comparison operators (!>, !<, !<>=), which SCO's native cc
++ * understands and gcc does not. The macros exist, so the canary below sees
++ * them, but they cannot be compiled by gcc. Undefine them here so the
++ * not_here() fallbacks are used instead. */
++#if defined(__GNUC__) && defined(PERL_SCO)
++#  undef isgreater
++#  undef isgreaterequal
++#  undef isless
++#  undef islessequal
++#  undef islessgreater
++#  undef isunordered
++#endif
++
+ #ifdef isgreater /* canary for all the C99 is*<cmp>* macros. */
+ #  define c99_isgreater	isgreater
+ #  define c99_isgreaterequal	isgreaterequal
