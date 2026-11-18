@@ -31,7 +31,7 @@ compatibility and bug fixes.
 > **Fresh SCO box?** Install
 > [curl with TLS](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5)
 > first. The full set of builds is indexed at
-> [tachytelic.net](https://tachytelic.net/2017/07/sco-openserver-5-binaries/).
+> [tachytelic.net](https://scoexpert.com/guides/sco-openserver-5-binaries/).
 
 The prebuilt tarball extracts from `/` into `/usr/local/perl-5.38.2`:
 
