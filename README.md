@@ -36,7 +36,7 @@ compatibility and bug fixes.
 The prebuilt tarball extracts from `/` into `/usr/local/perl-5.38.2`:
 
 ```sh
-curl -LO https://github.com/tachytelic/Perl-5.38.2-for-SCO-OpenServer-5/releases/download/v1.0.0/perl-5.38.2-sco.tar.gz
+/usr/local/bin/curl -LO https://github.com/tachytelic/Perl-5.38.2-for-SCO-OpenServer-5/releases/download/v1.0.0/perl-5.38.2-sco.tar.gz
 cd / && gunzip -c perl-5.38.2-sco.tar.gz | /usr/bin/tar xf -
 /usr/local/perl-5.38.2/bin/perl -v
 ```
